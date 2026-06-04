@@ -1,0 +1,156 @@
+/* IA-Sugerencia: ChatGPT — Se sugirió usar variables CSS para colores y tipografía */
+:root {
+    --color-principal: #6f4e37;
+    --color-secundario: #d9b382;
+    --color-fondo: #fff8f0;
+    --color-texto: #2b1d14;
+    --fuente-principal: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+}
+
+header {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--color-secundario);
+}
+
+section {
+    padding: 40px 30px;
+}
+
+#inicio {
+    text-align: center;
+    background-color: var(--color-secundario);
+}
+
+.btn-cta {
+    display: inline-block;
+    background-color: var(--color-principal);
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.btn-cta:hover {
+    background-color: #4b3324;
+    transform: scale(1.05);
+}
+
+/* IA-Sugerencia: ChatGPT — Se sugirió usar Grid para ordenar las tarjetas del menú */
+#menu ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-item {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.menu-item img {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 10px;
+}
+
+.precio {
+    font-weight: bold;
+    color: var(--color-principal);
+}
+
+#nosotros img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 500px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+button {
+    background-color: var(--color-principal);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #4b3324;
+}
+
+footer {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* IA-Sugerencia: ChatGPT — Se sugirió agregar media query para adaptar el sitio a celulares */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    #menu ul {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
